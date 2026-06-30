@@ -1,0 +1,56 @@
+HOW TO ADD MAPS, PHOTOS, PDFS, AND LISTINGS
+
+1. Put map or plot photos here:
+   outputs/assets/listings/
+
+2. Put restriction PDFs here:
+   outputs/assets/pdfs/
+
+3. Open this file:
+   outputs/listings-data.js
+
+4. For each property, edit these fields:
+
+   name: "Guyton Subdivision"
+   subdivision: "Guyton"
+   price: 30000
+   acres: 1
+   status: "Available"
+   location: "Grantor Lane, Ouachita Parish, LA 71225"
+   restrictions: [
+     "1-2 acre tracts",
+     "Public water: Yes",
+     "Public electricity: Yes"
+   ]
+   image: "assets/listings/guyton-map.jpg"
+   restrictionPdf: "assets/pdfs/guyton-restrictions.pdf"
+   google: "paste Google Maps link here"
+
+5. Status can be:
+   Available
+   Pending
+   Sold
+
+6. Good file names:
+   guyton-map.jpg
+   guyton-plot-photo.jpg
+   guyton-restrictions.pdf
+   wham-i-map.jpg
+   wham-i-restrictions.pdf
+
+7. If a property does not have a PDF yet, leave it blank:
+   restrictionPdf: ""
+
+8. If a property does not have a photo yet, leave it blank:
+   image: ""
+
+OLD WEBSITE IMAGES FOUND
+
+I copied a few small map thumbnails from the old klharper.net website into:
+outputs/assets/listings/old-site/
+
+One old Hwy 134 thumbnail was attached here:
+outputs/assets/listings/hwy-134-old-map.png
+
+The old website images are very small and blurry because Wix served them as thumbnails.
+Use newer/full-size map images when you have them.

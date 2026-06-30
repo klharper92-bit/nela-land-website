@@ -1,0 +1,22 @@
+Website launch files:
+C:\Users\kenne\Documents\Codex\2026-06-25\i-c\outputs\website-launch-20260630
+
+Launch ZIP:
+C:\Users\kenne\Documents\Codex\2026-06-25\i-c\outputs\nela-land-website-launch.zip
+
+Fast launch plan:
+1. Create a GitHub account or sign in.
+2. Create a new public repository, for example nela-land-website.
+3. Upload everything inside website-launch-20260630 to the repository.
+4. In the repository, open Settings > Pages.
+5. Under Build and deployment, choose Deploy from a branch.
+6. Choose branch main and folder /root, then save.
+7. GitHub will give you a live website link.
+
+Domain plan:
+1. Buy a domain from GoDaddy, Namecheap, Google Domains/Squarespace Domains, or another registrar.
+2. In GitHub Pages, add the custom domain.
+3. In the domain DNS settings, point the domain to GitHub Pages.
+
+Git note:
+Git is not installed on this computer right now. You can still launch by uploading files on GitHub in the browser, but installing Git will make updates easier later.

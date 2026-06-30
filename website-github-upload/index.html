@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NELA Land Development | Kenneth Harper</title>
+    <meta
+      name="description"
+      content="Land lots for sale with prices, restrictions, map photos, and Google location links."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top-strip">
+      <span>Owner-financed land in Northeast Louisiana</span>
+      <a href="tel:+13187890886">318-789-0886</a>
+      <a href="mailto:klharper92@gmail.com">klharper92@gmail.com</a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="NELA Land Development home">
+        <span class="brand-mark">KH</span>
+        <span>
+          <strong>NELA Land Development</strong>
+          <small>Office of Kenneth Harper</small>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#lots">Land For Sale</a>
+        <a href="#services">Services</a>
+        <a href="#map">Map</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Land sales overview">
+        <img src="assets/hero-land.jpg" alt="Aerial view of land lots and rural roads" />
+        <div class="hero-overlay">
+          <p class="eyebrow">Ouachita Parish and Northeast Louisiana</p>
+          <h1>Your path to land ownership starts here.</h1>
+          <p>
+            Browse current land listings with map previews, plat PDFs, availability notes, and
+            Google location links.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#lots">Current Listings</a>
+            <a class="button secondary" href="#contact">Call or Text</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="land-types" aria-label="Land categories">
+        <article>
+          <span>01</span>
+          <strong>Home Sites</strong>
+        </article>
+        <article>
+          <span>02</span>
+          <strong>Mobile Home Lots</strong>
+        </article>
+        <article>
+          <span>03</span>
+          <strong>RV & Camp Tracts</strong>
+        </article>
+        <article>
+          <span>04</span>
+          <strong>Owner Financing</strong>
+        </article>
+      </section>
+
+      <section class="quick-stats" aria-label="Property summary">
+        <article>
+          <strong id="available-count">0</strong>
+          <span>available lots</span>
+        </article>
+        <article>
+          <strong id="price-range">$0</strong>
+          <span>price range</span>
+        </article>
+        <article>
+          <strong id="acre-range">0 acres</strong>
+          <span>lot sizes</span>
+        </article>
+      </section>
+
+      <section class="toolbar" aria-label="Lot filters">
+        <div>
+          <label for="search">Search by lot or location</label>
+          <input id="search" type="search" placeholder="Parish, road, lot name..." />
+        </div>
+        <div>
+          <label for="budget">Max price</label>
+          <select id="budget">
+            <option value="all">Any price</option>
+            <option value="50000">Up to $50,000</option>
+            <option value="100000">Up to $100,000</option>
+            <option value="200000">Up to $200,000</option>
+          </select>
+        </div>
+        <div>
+          <label for="parish">Parish</label>
+          <select id="parish">
+            <option value="all">Any parish</option>
+          </select>
+        </div>
+        <div>
+          <label for="subdivision">Subdivision</label>
+          <select id="subdivision">
+            <option value="all">Any subdivision</option>
+          </select>
+        </div>
+        <div>
+          <label for="status">Status</label>
+          <select id="status">
+            <option value="all">Any status</option>
+            <option value="Available">Available</option>
+            <option value="Sold">Sold</option>
+            <option value="Coming Up">Coming Up</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="section-heading" id="lots">
+        <p class="eyebrow">Latest listings</p>
+        <h2>Current Land Listings</h2>
+      </section>
+
+      <section class="lot-grid" id="lot-grid" aria-live="polite"></section>
+
+      <section class="services" id="services">
+        <div>
+          <p class="eyebrow">Land services</p>
+          <h2>Land ownership made easier</h2>
+        </div>
+        <article>
+          <h3>Flexible Financing</h3>
+          <p>Several listings include financing options, helping buyers take the first step toward land ownership without a complicated process.</p>
+          <a href="#contact">Ask About Terms</a>
+        </article>
+        <article>
+          <h3>Before You Visit</h3>
+          <p>Review lot size, price, utilities, restrictions, school zone, and map information before scheduling a showing.</p>
+          <a href="#lots">Browse Listings</a>
+        </article>
+      </section>
+
+      <section class="map-section" id="map">
+        <div>
+          <p class="eyebrow">Location guide</p>
+          <h2>Google-ready location links</h2>
+          <p>
+            Each listing can show a parcel map, plot photo, Google Maps link, sale status, and a
+            downloadable restriction PDF.
+          </p>
+        </div>
+        <div class="map-frame" id="map-preview">
+          <div class="map-pin"></div>
+          <span>Map photo / survey image area</span>
+        </div>
+      </section>
+
+      <section class="notice" aria-label="Buyer notice">
+        <h2>Buyer Notice</h2>
+        <p>
+          Maps, acreage, prices, restrictions, utilities, access, and availability must be
+          verified by the buyer before making an offer. Financing terms, lot availability, and
+          sales prices may change without notice.
+        </p>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow">Let's connect</p>
+          <h2>Contact Kenneth Harper's office</h2>
+          <p>
+            Call or text about current listings, financing options, directions, restrictions, and
+            showing times.
+          </p>
+          <address>
+            <strong>Main Office</strong>
+            3215 Armand Street<br />
+            Monroe, LA 71203<br />
+            <strong>Mailing</strong>
+            PO Box 7<br />
+            West Monroe, LA 71294<br />
+            <strong>Phone</strong>
+            318-789-0886<br />
+            318-651-2144
+          </address>
+        </div>
+        <form>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="Your phone number" />
+          </label>
+          <label>
+            Interested lot
+            <select name="lot" id="contact-lot"></select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="I want more information about this land."></textarea>
+          </label>
+          <button type="submit">Request Information</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>NELA Land Development Office of Kenneth Harper</span>
+      <span>Land ownership made easy - explore owner financing options today.</span>
+    </footer>
+
+    <script src="listings-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
